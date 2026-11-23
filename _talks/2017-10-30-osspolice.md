@@ -1,5 +1,5 @@
 ---
-title: "Identifying Open-Source License Violation and 1-day Security Risk at Large Scale"
+title: "Identifying Open-Source License Violation and 1-Day Security Risk at Large Scale"
 collection: talks
 type: "Conference presentation"
 permalink: /talks/2017-10-30-osspolice
